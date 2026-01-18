@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIT Club ChatBot</title>
+    <link rel="stylesheet" href="que_styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>VIT Club ChatBot</h1>
+    
+    <label for="options">What Type Of Club are you looking for?</label>
+    <select id="options" onchange="displaySubOptions()">
+        <option value="">Select an option</option>
+        <option value="option1">Technical</option>
+        <option value="option2">Non Technical</option>
+    </select>
+    
+    <div id="subOptionsContainer" style="display:none;">
+        <label for="subOptions">In the type selected, What would be your preferable choice?</label>
+        <select id="subOptions" onchange="displaySubSubOptions()">
+            <option value="">Select an option</option>
+        </select>
+    </div>
+    
+    <div id="subSubOptionsContainer" style="display:none;">
+        <label for="subSubOptions">Suggested Clubs are:</label>
+        <select id="subSubOptions" onchange="displayInfo()">
+            <option value="">Select an option</option>
+        </select>
+    </div>
+
+    <div id="info"></div>
+</div>
+
+
+<script src="que_script.js"></script>
+</body>
+</html>

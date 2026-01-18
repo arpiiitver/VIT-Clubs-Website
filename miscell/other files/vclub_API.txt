@@ -1,0 +1,22 @@
+Getting membership Information
+
+HTTP Method get:
+URL http://site.com/membership?userid=id
+Result: JASOn ARRAY Of below
+[{"club_name":"name", "reg_staus":"status"}....]          
+e.g.
+http://site.com/membership?userid=123
+[{"club_name":"EPEC", "reg_staus":"Registerd"},{"club_name":"ZEPHYR", "reg_staus":"Pending Approval"},{"club_name":"ANTARIKSH", "reg_staus":"Revoked"}]
+
+=================
+Login Req
+HTTP Method Post:
+URL http://site.com/login
+Data: User login form
+Result: send back user data in JSON 
+{"userName": "Name", "userId":"Id"}
+
+e.g.
+REq: http://site.com/login
+Data: userid=123, PW=pw
+Result: {"userName": "Arpit Verma", "userId":"ArpitVerma"}

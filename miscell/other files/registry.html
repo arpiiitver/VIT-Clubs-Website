@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VIT Clubs Registration Form</title>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,300italic,400italic,600' rel='stylesheet' type='text/css'>
+<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700" rel="stylesheet">
+<style>
+  html, body {
+  min-height: 100%;
+  }
+  body, div, form, input, select, p { 
+  padding: 0;
+  margin: 0;
+  outline: none;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 24px;
+  }
+  h1 {
+  margin: 0;
+  font-weight: 400;
+  color: #0E1111;
+  }
+  .main-block {
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  background: #d8d7d7;
+  background-size: auto;
+  }
+  form {
+  width: 100%;
+  padding: 20px;
+  color: #0E1111;
+  }
+  fieldset {
+  border-top: 10px solid #3CB034;
+  border-bottom: 10px solid #3CB034;
+  border-left: 10px solid #3CB034;
+  border-right: 10px solid #3CB034;
+  }
+  .personal-details {
+  flex-wrap: wrap;
+  margin-top: 12px;
+  }
+  .personal-details >div >div {
+  display: flex;
+  align-items: left;
+  margin-bottom: 15px;
+  color: #0E1111;
+  text-align: left;
+  }
+  .personal-details >div, input, label {
+  width: 100%;
+  }
+  input {
+  padding: 5px;
+  vertical-align: middle;
+  }
+  select {
+  width: calc(100% + 26px);
+  padding: 5px 0;
+  font: #d8d7d7;
+  align-self: left;
+  }
+  button {
+  width: 50%;
+  padding: 10px 0;
+  margin: 10px auto;
+  border-radius: 5px; 
+  border: none;
+  background: #3CB034; 
+  font-size: 14px;
+  font-weight: 600;
+  color: #0E1111;
+  }
+  button:hover {
+  background: #1f701a;
+  }
+  @media (min-width: 568px) {
+  .personal-details >div {
+  width: 70%;
+  }
+  label {
+  width: 50%;
+  }
+  input {
+  width: 60%;
+  }
+  select, .dropdown{
+  width: calc(60% + 16px);
+  }
+  }
+</style>
+</head>
+<body style="background-color: #d8d7d7;">
+<div class="main-block">
+<form action="contact.php" method="post">
+<h1>VIT Clubs Registration</h1>
+<fieldset>
+<div class="personal-details">
+<div>
+<div><label>Name</label><input type="text" name="name" required></div>
+<div><label>Phone</label><input type="text" name="phone" required></div>
+<div><label>Email</label><input type="text" name="email"></div>
+<div><label>PRN</label><input type="text" name="prn" required></div>
+<div><label>Division</label><input type="text" name="div" required></div>
+<div>
+<label>Branch</label> 
+<select name="branch" required>
+<option value=""></option>
+<option value="Computer Engineering">Computer Engineering</option>
+<option value="Computer Science and Engineering (AI)">Computer Science and Engineering (AI)</option>
+<option value="Computer Science and Engineering (AI&ML)">Computer Science and Engineering (AI&ML)</option>
+<option value="Information Technology">Information Technology</option>
+<option value="Artifical Intelligence % Data Science">Artificial Intelligence & Data Science</option>
+<option value="Electronics & Telecommunication Engineering">Electronics & Telecommunication Engineering</option>
+<option value="Mechanical Engineering">Mechanical Engineering</option>
+<option value="Chemical Engineering">Chemical Engineering</option>
+<option value="Instrumentation Engineering">Instrumentation Engineering</option>
+</select>
+</div>
+<div> 
+<label>Year</label> 
+<select name="year"required>
+<option value=""></option>
+<option value="First Year">First Year</option>
+<option value="Second Year">Second Year</option>
+<option value="Third Year">Third Year</option>
+<option value="Fourth Year">Fourth Year</option>
+</select>
+</div>
+<div>
+<label>Clubs</label> 
+<select name="club" required>
+<option value=""></option>
+<option value="Sports Club">Sports Club</option>
+<option value="EPEC (EC)">EPEC (EC)</option>
+<option value="EPEC (Social Media)">EPEC (Social Media)</option>
+<option value="Zephyr">Zephyr</option>
+<option value="Antariksh">Antariksh</option>
+</select>
+</div>
+</fieldset>
+<div>
+<button type="submit" name="submit" href="/">Submit</button>
+</div> 
+</body>
+</html>
